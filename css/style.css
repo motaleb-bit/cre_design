@@ -202,3 +202,21 @@ height: 100%;
     color:#FF6B00;
     margin-bottom: 20px;
   }
+  /* //service part start// */
+  #servicePart {
+    padding: 0 auto;
+    background: #FFFFFF;
+  }
+  .frame2 {
+    display: flex;
+    justify-content:center;
+    gap:5px;
+    margin-top: 130px;
+  }
+  .serviceContent h1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  /* //service part end// */
